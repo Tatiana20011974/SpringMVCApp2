@@ -1,21 +1,22 @@
-package com.example.config;
+package com.example;
 
-import org.jspecify.annotations.Nullable;
+import com.example.config.SpringConfig;
 import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
 
 public class MySpringMvcDispatcherServletInitializer extends AbstractAnnotationConfigDispatcherServletInitializer {
+
     @Override
-    protected Class<?> @Nullable [] getRootConfigClasses() {
+    protected Class<?>[] getRootConfigClasses() {
         return null;
     }
 
     @Override
-    protected Class<?> @Nullable [] getServletConfigClasses() {
-        return new Class[] {SpringConfig.class};
+    protected Class<?>[] getServletConfigClasses() {
+        return new Class[]{SpringConfig.class};
     }
 
     @Override
     protected String[] getServletMappings() {
-        return new String[] {"/"};
+        return new String[]{"/"};
     }
 }
